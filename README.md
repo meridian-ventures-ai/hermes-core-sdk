@@ -61,6 +61,10 @@ getChats();
 - `sdk.messages.getMessages(chatId)`
 - `sdk.messages.createMessage({...})`
 
+#### WebRTC Sessions
+
+- `sdk.webrtcSessions.getById(sessionId)` — status, stage timestamps, failure/end details and recording path of an interview session; throws `HermesSDKError` (404) if it isn't in your tenant
+
 ## Development
 
 Build the SDK:

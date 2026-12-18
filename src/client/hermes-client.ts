@@ -16,6 +16,7 @@ import { ChangeRequestService } from "../services/change-request/change-request.
 import { AgenticService } from "../services/agentic/agentic.service";
 import { MemoryService } from "../services/memory/memory.service";
 import { QuestionBankService } from "../services/question-bank/question-bank.service";
+import { WebrtcSessionService } from "../services/webrtc-session/webrtc-session.service";
 
 export class HermesSDKError extends Error {
     constructor(
@@ -50,6 +51,7 @@ export class HermesClient {
     public agentic: AgenticService;
     public memory: MemoryService;
     public questionBank: QuestionBankService;
+    public webrtcSessions: WebrtcSessionService;
 
     constructor(config: SDKConfig) {
         this.config = config;
@@ -86,6 +88,7 @@ export class HermesClient {
         this.agentic = new AgenticService(config);
         this.memory = new MemoryService(this.httpClient);
         this.questionBank = new QuestionBankService(this.httpClient);
+        this.webrtcSessions = new WebrtcSessionService(this.httpClient);
     }
 
     /**
