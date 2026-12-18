@@ -17,3 +17,4 @@ export * from './services/agentic/agentic.types';
 export * from './services/link-analytics/link-analytics.types';
 export * from './services/chat-link-analytics/chat-link-analytics.types';
 export * from './services/question-bank/question-bank.types';
+export * from './services/webrtc-session/webrtc-session.types';

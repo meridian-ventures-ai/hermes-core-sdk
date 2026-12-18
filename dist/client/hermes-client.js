@@ -21,6 +21,7 @@ const change_request_service_1 = require("../services/change-request/change-requ
 const agentic_service_1 = require("../services/agentic/agentic.service");
 const memory_service_1 = require("../services/memory/memory.service");
 const question_bank_service_1 = require("../services/question-bank/question-bank.service");
+const webrtc_session_service_1 = require("../services/webrtc-session/webrtc-session.service");
 class HermesSDKError extends Error {
     constructor(message, statusCode, code, details) {
         super(message);
@@ -65,6 +66,7 @@ class HermesClient {
         this.agentic = new agentic_service_1.AgenticService(config);
         this.memory = new memory_service_1.MemoryService(this.httpClient);
         this.questionBank = new question_bank_service_1.QuestionBankService(this.httpClient);
+        this.webrtcSessions = new webrtc_session_service_1.WebrtcSessionService(this.httpClient);
     }
     /**
      * Set the access token (JWT) for authentication.
